@@ -1,5 +1,3 @@
-@REM CRIO_SOLUTION_AND_STUB_START_MODULE_L1
-@REM CRIO_SOLUTION_AND_STUB_END_MODULE_L1
 @rem
 @rem Copyright 2015 the original author or authors.
 @rem
@@ -28,6 +26,7 @@ if "%OS%"=="Windows_NT" setlocal
 
 set DIRNAME=%~dp0
 if "%DIRNAME%"=="" set DIRNAME=.
+@rem This is normally unused
 set APP_BASE_NAME=%~n0
 set APP_HOME=%DIRNAME%
 
